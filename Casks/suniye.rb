@@ -5,8 +5,8 @@
 # pushed to the kishanhitk/homebrew-tap repository as Casks/suniye.rb on every
 # stable release. Do not edit the rendered file in the tap directly.
 cask "suniye" do
-  version "0.0.87"
-  sha256 "18a61ad750817ae6b3bcf5a4b3846154ebf97bb88854919f3e580cd260d6f803"
+  version "0.0.88"
+  sha256 "e64b5713618b68fc4c24bd727ea4803b507fb2fe2441fe4695f22bd7d23a8e6f"
 
   url "https://github.com/kishanhitk/suniye/releases/download/v#{version}/Suniye.dmg",
       verified: "github.com/kishanhitk/suniye/"
@@ -23,6 +23,7 @@ cask "suniye" do
   depends_on macos: :sonoma
 
   app "Suniye.app"
+  binary "#{appdir}/Suniye.app/Contents/Helpers/suniye"
 
   zap trash: [
     "~/Library/Application Support/Suniye",
