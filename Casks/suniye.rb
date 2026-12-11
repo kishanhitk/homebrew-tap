@@ -5,8 +5,8 @@
 # pushed to the kishanhitk/homebrew-tap repository as Casks/suniye.rb on every
 # stable release. Do not edit the rendered file in the tap directly.
 cask "suniye" do
-  version "0.0.93"
-  sha256 "85da92f188f703f9795c9dc89180b24413f17c0e8d5c78b0ba49970ea9f4a697"
+  version "0.0.94"
+  sha256 "b9419d8eb7fdcecccce35a2a71322edc86083a76b638e089a982d1599fba9939"
 
   url "https://github.com/kishanhitk/suniye/releases/download/v#{version}/Suniye.dmg",
       verified: "github.com/kishanhitk/suniye/"
